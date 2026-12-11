@@ -1,0 +1,74 @@
+{
+  "models": {
+    "RuleBaseline": {
+      "precision": "1.000 +/- 0.000",
+      "recall": "0.403 +/- 0.038",
+      "f1": "0.574 +/- 0.038",
+      "roc_auc": "0.701 +/- 0.019",
+      "pr_auc": "0.429 +/- 0.036",
+      "clean_fpr_pct": "0.00% +/- 0.00%",
+      "landslide_fpr_pct": "0.00% +/- 0.00%"
+    },
+    "IsolationForest": {
+      "precision": "0.596 +/- 0.115",
+      "recall": "0.416 +/- 0.118",
+      "f1": "0.477 +/- 0.066",
+      "roc_auc": "0.855 +/- 0.019",
+      "pr_auc": "0.522 +/- 0.050",
+      "clean_fpr_pct": "1.45% +/- 0.90%",
+      "landslide_fpr_pct": "0.82% +/- 0.72%"
+    },
+    "RandomForest": {
+      "precision": "0.954 +/- 0.022",
+      "recall": "0.961 +/- 0.025",
+      "f1": "0.957 +/- 0.009",
+      "roc_auc": "1.000 +/- 0.000",
+      "pr_auc": "0.990 +/- 0.003",
+      "clean_fpr_pct": "0.22% +/- 0.11%",
+      "landslide_fpr_pct": "0.18% +/- 0.23%"
+    },
+    "HybridXAI": {
+      "precision": "0.930 +/- 0.043",
+      "recall": "0.839 +/- 0.024",
+      "f1": "0.881 +/- 0.010",
+      "roc_auc": "0.999 +/- 0.000",
+      "pr_auc": "0.976 +/- 0.006",
+      "clean_fpr_pct": "0.31% +/- 0.21%",
+      "landslide_fpr_pct": "0.22% +/- 0.26%"
+    }
+  },
+  "per_class": {
+    "A1_OVER_VOTING": {
+      "recall_pct": "33.8% +/- 8.8%",
+      "fidelity_pct": "96.0% +/- 11.1%"
+    },
+    "A2_VOTE_PADDING": {
+      "recall_pct": "88.8% +/- 6.5%",
+      "fidelity_pct": "100.0% +/- 0.0%"
+    },
+    "A3_VOID_INFLATION": {
+      "recall_pct": "100.0% +/- 0.0%",
+      "fidelity_pct": "100.0% +/- 0.0%"
+    },
+    "A4_CLIENTELIST_SWING": {
+      "recall_pct": "100.0% +/- 0.0%",
+      "fidelity_pct": "100.0% +/- 0.0%"
+    },
+    "A5_ROUNDED_DELAYED_SHEET": {
+      "recall_pct": "100.0% +/- 0.0%",
+      "fidelity_pct": "100.0% +/- 0.0%"
+    }
+  },
+  "loato": {
+    "A1_OVER_VOTING": "0.0%",
+    "A2_VOTE_PADDING": "0.0%",
+    "A3_VOID_INFLATION": "0.0%",
+    "A4_CLIENTELIST_SWING": "2.0%",
+    "A5_ROUNDED_DELAYED_SHEET": "2.0%"
+  },
+  "hash_chain_baseline": {
+    "mean_ms": 0.011666329545735064,
+    "p95_ms": 0.022038049996808695,
+    "throughput_tps": 85716.76259270222
+  }
+}
